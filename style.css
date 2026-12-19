@@ -149,8 +149,8 @@ h1,h2,h3{font-family:var(--fh);line-height:1.3;color:var(--ink)}
 .fab svg{width:30px;height:30px}
 
 /* lightbox */
-.lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
-.lb::backdrop{background:rgba(14,12,10,.92)}
+.lb{border:0;padding:0;background:rgba(14,12,10,.96);max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
+.lb::backdrop{background:rgba(14,12,10,.96)}
 .lb[open]{display:flex;align-items:center;justify-content:center}
 .lb figure{max-width:min(92vw,1100px);display:flex;flex-direction:column;align-items:center;gap:12px}
 .lb img{max-height:82vh;width:auto;border-radius:12px}
